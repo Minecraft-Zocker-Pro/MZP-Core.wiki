@@ -15,7 +15,7 @@ In our example we used the IDE IntelliJ IDEA.
 
 <h4>Creating Project</h4>
 <p>
-After starting the IDE it will open a window where you can create on the right side an new project.
+After starting the developer IDE it will open a new window where you can create on the right side an new project.
 </p>
 <img src="https://i.gyazo.com/e6aad9bde0ffdd45224098d045924bce.png"><br>
 <p>
