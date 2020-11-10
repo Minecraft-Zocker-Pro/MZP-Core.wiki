@@ -14,8 +14,7 @@
 <ul>
 <li>Basic</li>
  <ul>
-   <li>Installation</li>
-   <li>Configure</li>
+   <li>Installation & Configure</li>
    <li>Hello World</li>
    <li>Command</li>
 </ul>
