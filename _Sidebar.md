@@ -1,13 +1,13 @@
 <b>Information</b>
 <ul>
- <li>What is MZP-Core?</li>
- <li>Links</li>
+ <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/What-is-MZP-Core%3F">What is MZP-Core?</a></li>
+ <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Links">Links</a></li>
 </ul>
 
 <b>Server Owner</b>
 <ul>
-  <li>Installation</li>
-  <li>Configuration</li>
+  <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Installation">Installation</a></li>
+  <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Configuration">Configuration</a></li>
 </ul>
 
 <b>Developer</b>
