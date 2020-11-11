@@ -1,6 +1,7 @@
 <h3>Developer ItemBuilder</h3>
 <p>
-With the built in ItemBuilder you can create in few step an custom item.
+With the built in ItemBuilder you can create in few step an custom item.<br>
+Here are few examples<br>
 </p>
 
 <b>DisplayName</b>
