@@ -21,11 +21,23 @@
      <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Sub-Command">Sub Command</a></li>
      <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Tab-Complete-Command">Tab Complete</a></li>
    </ul>
+  <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Material">Material</a></li>
+  <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Sound">Sound</a></li>
 </ul>
 <li>Advanced</li>
   <ul>
-    <li>Inventory</li>
+    <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-ItemBuilder">ItemBuilder</a></li>
     <li>Storage</li>
+    <li>Inventory</li>
+    <li>Player Data</li>
+    <ul>
+      <li>Get</li>
+      <li>Set</li>
+      <li>HasValue</li>
+      <li>IsValue</li>
+      <li>Insert</li>
+      <li>Delete</li>
+    </ul>
   </ul>
 <li>Common Problems</li>
 <li>Frequently Asked Questions</li>
