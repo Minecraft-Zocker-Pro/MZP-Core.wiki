@@ -23,6 +23,7 @@
    </ul>
   <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Material">Material</a></li>
   <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Sound">Sound</a></li>
+ <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Particle">Particle</a></li>
 </ul>
 <li>Advanced</li>
   <ul>
