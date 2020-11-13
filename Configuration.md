@@ -10,6 +10,17 @@ There are three files.
 </ul>
 </p>
 
+<b>Config</b>
+
+```
+config:
+  version: 0.0.2
+  setup: true
+core:
+  server:
+    name: my-server
+```
+
 <b>Storage</b>
 ```
 config:
