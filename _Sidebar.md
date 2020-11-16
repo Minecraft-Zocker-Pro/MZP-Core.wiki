@@ -30,9 +30,15 @@
     <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-ItemBuilder">ItemBuilder</a></li>
     <li>Storage</li>
     <li>Inventory</li>
+    <ul>
+      <li>Static</li>
+      <li>Updatable</li>
+      <li>Anvil</li>
+    </ul>
     <li>Player Data</li>
     <ul>
       <li>Get</li>
+      <li>GetList</li>
       <li>Set</li>
       <li>HasValue</li>
       <li>IsValue</li>
