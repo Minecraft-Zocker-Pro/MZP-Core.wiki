@@ -24,22 +24,22 @@ ItemStack itemStack = new ItemBuilder(Material.STONE)
 
 ```
 ItemStack itemStack = new ItemBuilder(Material.STONE)
-	.addItemFlag(ItemFlag.HIDE_ENCHANTS)
-	.toItemStack();
+  .addItemFlag(ItemFlag.HIDE_ENCHANTS)
+  .toItemStack();
 ```
 
 <b>Lores</b>
 
 ```
 ItemStack itemStack = new ItemBuilder(Material.STONE)
-	.addWhiteSpaceLore()
-	.addLore("My Custom Item")
-	.toItemStack();
+  .addWhiteSpaceLore()
+  .addLore("My Custom Item")
+  .toItemStack();
 ```
 
 <b>Armor Color</b>
 ```
 ItemStack itemStack = new ItemBuilder(Material.STONE)
-	.setArmorColor(Color.TEAL)
-	.toItemStack();
+  .setArmorColor(Color.TEAL)
+  .toItemStack();
 ```
