@@ -7,7 +7,7 @@ Here are few examples<br>
 <b>DisplayName</b>
 
 ```
-ItemStack itemStack = new ItemBuilder(Material.STONE)
+ItemStack itemStack = new ItemBuilder(CompatibleMaterial.STONE.getMaterial())
   .setDisplayName("Test Item")
   .toItemStack();
 ```
@@ -15,7 +15,7 @@ ItemStack itemStack = new ItemBuilder(Material.STONE)
 <b>Enchantments</b>
 
 ```
-ItemStack itemStack = new ItemBuilder(Material.STONE)
+ItemStack itemStack = new ItemBuilder(CompatibleMaterial.STONE.getMaterial())
   .addEnchantment(Enchantment.DAMAGE_ALL, 1)
   .toItemStack();
 ```
@@ -23,7 +23,7 @@ ItemStack itemStack = new ItemBuilder(Material.STONE)
 <b>ItemFlags</b>
 
 ```
-ItemStack itemStack = new ItemBuilder(Material.STONE)
+ItemStack itemStack = new ItemBuilder(CompatibleMaterial.STONE.getMaterial())
   .addItemFlag(ItemFlag.HIDE_ENCHANTS)
   .toItemStack();
 ```
@@ -31,7 +31,7 @@ ItemStack itemStack = new ItemBuilder(Material.STONE)
 <b>Lores</b>
 
 ```
-ItemStack itemStack = new ItemBuilder(Material.STONE)
+ItemStack itemStack = new ItemBuilder(CompatibleMaterial.STONE.getMaterial())
   .addWhiteSpaceLore()
   .addLore("My Custom Item")
   .toItemStack();
@@ -39,7 +39,7 @@ ItemStack itemStack = new ItemBuilder(Material.STONE)
 
 <b>Armor Color</b>
 ```
-ItemStack itemStack = new ItemBuilder(Material.STONE)
+ItemStack itemStack = new ItemBuilder(CompatibleMaterial.LEATHER_CHESTPLATE.getMaterial())
   .setArmorColor(Color.TEAL)
   .toItemStack();
 ```
