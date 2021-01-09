@@ -42,7 +42,7 @@ Select on the left side "Java Class" on the package and call it "Main" or your p
 We need two libraries<br>
 <ul>
 <li><a href="https://papermc.io/downloads#Paper-1.16">PaperSpigot</a></li>
-<li><a href="https://www.spigotmc.org/resources/mzp-core-api-dynamic-sql-inventory-anvil-itembuilder-title-actionbar-more.85694/"></a>MZP-Core</li>
+<li><a href="https://www.spigotmc.org/resources/mzp-core-api-dynamic-sql-inventory-anvil-itembuilder-title-actionbar-more.85694/">MZP-Core</a></li>
 </ul>
 </p>
 
