@@ -26,7 +26,7 @@ public InventoryType getInventoryType() {
 
 @Override
 public Integer getSize() {
-	return 54;
+  return 54;
 }
 
 @Override
