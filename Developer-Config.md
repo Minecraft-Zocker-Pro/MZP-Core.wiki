@@ -11,26 +11,26 @@ Config CORE_CONFIG = new Config("core.yml", this.getPluginName());
 <b>Adding entries</b>
 ```
 // boolean
-CORE_STORAGE.set("config.test.enabled", false, "0.0.1");
+CORE_CONFIG.set("config.test.enabled", false, "0.0.1");
 
 // String
-CORE_STORAGE.set("config.test.name", "custom-name", "0.0.1");
+CORE_CONFIG.set("config.test.name", "custom-name", "0.0.1");
 
 // int
-CORE_STORAGE.set("config.test.number", 100, "0.0.1");
+CORE_CONFIG.set("config.test.number", 100, "0.0.1");
 
 // double
-CORE_STORAGE.set("config.test.chance", 0.1, "0.0.1");
+CORE_CONFIG.set("config.test.chance", 0.1, "0.0.1");
 
 // list
-CORE_STORAGE.set("config.test.list", new String[]{"my_world", "my_world_nether"}, "0.0.1");
+CORE_CONFIG.set("config.test.list", new String[]{"my_world", "my_world_nether"}, "0.0.1");
 ```
 
 <b>Saving</b>
 
 ```
 // save the config file with the version 0.0.1
-CORE_MESSAGE.setVersion("0.0.1", true);
+CORE_CONFIG.setVersion("0.0.1", true);
 ```
 
 <b>How I can upgrade my config automatic?</b>
