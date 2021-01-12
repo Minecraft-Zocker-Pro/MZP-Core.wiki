@@ -35,7 +35,7 @@
     <li>Storage</li>
     <li>Inventory</li>
     <ul>
-      <li>Static</li>
+      <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Inventory-Static">Static</a></li>
       <li>Updatable</li>
       <li>Anvil</li>
     </ul>
