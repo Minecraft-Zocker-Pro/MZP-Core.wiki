@@ -20,7 +20,7 @@ CORE_STORAGE.set("config.test.name", "custom-name", "0.0.1");
 CORE_STORAGE.set("config.test.number", 100, "0.0.1");
 
 // double
-CORE_STORAGE.set("config.test.number", 0.1, "0.0.1");
+CORE_STORAGE.set("config.test.chance", 0.1, "0.0.1");
 
 // list
 CORE_STORAGE.set("config.test.list", new String[]{"my_world", "my_world_nether"}, "0.0.1");
