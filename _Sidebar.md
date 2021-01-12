@@ -21,6 +21,7 @@
      <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Sub-Command">Sub Command</a></li>
      <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Tab-Complete-Command">Tab Complete</a></li>
    </ul>
+  <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Config">Config</a></li>
   <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Material">Material</a></li>
   <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Sound">Sound</a></li>
   <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Particle">Particle</a></li>
