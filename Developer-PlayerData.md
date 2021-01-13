@@ -71,7 +71,7 @@ String createTable = "CREATE TABLE IF NOT EXISTS `" + MY_DATABASE_TABLE + "` (`p
 ```
 
 <p>
-Now we need to execute the createTable query. Dont forget to implement the method verifyDatabase on startup! <br>
+Now we need to execute the createTable query. Dont forget to implement the method verifyDatabase() on startup! <br>
 </p>
 
 ```
