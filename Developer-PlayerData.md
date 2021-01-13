@@ -84,3 +84,7 @@ if (StorageManager.isMySQL()) {
 assert StorageManager.getSQLiteDatabase() != null : "Create table failed.";
 StorageManager.getSQLiteDatabase().createTable(createTable);
 ```
+
+<p>
+After the successful setup, you can continue with Get.
+</p>
