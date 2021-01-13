@@ -86,5 +86,5 @@ StorageManager.getSQLiteDatabase().createTable(createTable);
 ```
 
 <p>
-After the successful setup, you can continue with Get.
+After the successful setup, you can continue with PlayerData Get tutorial.
 </p>
