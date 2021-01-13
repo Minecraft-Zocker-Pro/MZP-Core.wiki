@@ -24,6 +24,9 @@
   <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Config">Config</a></li>
   <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Material">Material</a></li>
   <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Sound">Sound</a></li>
+  <ul>
+    <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Sound-Incident">Incident</a></li>
+  </ul>
   <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Particle">Particle</a></li>
   <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Message">Message</a></li>
   <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-Title">Title</a></li>
