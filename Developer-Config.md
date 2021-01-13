@@ -33,6 +33,18 @@ CORE_CONFIG.set("config.test.list", new String[]{"my_world", "my_world_nether"},
 CORE_CONFIG.setVersion("0.0.1", true);
 ```
 
+<b>How I can read from the config?</b>
+
+```
+// String
+CORE_CONFIG.getString("config.test.name");
+
+// boolean
+CORE_CONFIG.getBool("config.test.chance");
+
+...
+```
+
 <b>How I can upgrade my config automatic?</b>
 <p>
 If you want to change or add a new entry, then you need to increase the version.<br>
