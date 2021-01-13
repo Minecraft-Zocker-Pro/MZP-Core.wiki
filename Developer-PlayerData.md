@@ -34,7 +34,7 @@ It is always possible to switch between SQL and MySQL:
 <b>Synchron und Asynchron</b>
 <p>
 The API work mainly only asynchron. It is not recommended to use it synchron.<br>
-Every response from the PlayerData give you the object CompletableFuture back.
+Every response from the PlayerData give you the object CompletableFuture back. That mean, you have still the possibility to work synchron.
 </p>
 
 <b>How I can implement my own data?</b>
