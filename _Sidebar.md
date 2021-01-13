@@ -42,7 +42,7 @@
       <li>Updatable</li>
       <li>Anvil</li>
     </ul>
-    <li>Player Data</li>
+    <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-PlayerData">Player Data</a></li>
     <ul>
       <li>Get</li>
       <li>GetList</li>
