@@ -1,6 +1,6 @@
 <h3>Developer PlayerData Get</h3>
 <p>
-Before we can start with reading our first data from the storage system, you need to follow the <a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-PlayerData">PlayerData</a> tutorial.<br>
+Before you can start with reading our first data from the storage system, you need to follow the <a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-PlayerData">PlayerData</a> tutorial.<br>
 <br>
 <b>Read one column</b><br>
 Create in your ExampleZocker class a new method:
