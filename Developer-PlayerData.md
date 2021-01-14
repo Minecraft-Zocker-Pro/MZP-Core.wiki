@@ -28,7 +28,7 @@ Calling, example the .get() method from the PlayerData, it load automatic in bac
 The structure:<br>
 PlayerData -> DatabaseHelper -> DatabaseInterface<br>
 <br>
-It is always possible to switch between SQL and MySQL:
+It is always possible to switch between SQL and MySQL.
 </p>
 
 <b>Synchron und Asynchron</b>
