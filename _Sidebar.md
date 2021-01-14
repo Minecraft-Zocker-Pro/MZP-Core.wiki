@@ -52,6 +52,8 @@
       <li>Insert</li>
       <li>Delete</li>
     </ul>
+    <li>Item Serializer</l>
+    <li>Custom Event</li>
   </ul>
 <li>Common Problems</li>
 <li>Frequently Asked Questions</li>
