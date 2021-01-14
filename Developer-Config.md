@@ -1,6 +1,7 @@
 <h3>Developer Config</h3>
 <p>
 Creating configuration files is super easy with the API. Every config file have his own version for upgrading in future versions.<br>
+The version format must be "0.0.1".
 </p>
 
 <b>Creating the config</b>
