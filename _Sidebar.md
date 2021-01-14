@@ -44,7 +44,7 @@
     </ul>
     <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-PlayerData">Player Data</a></li>
     <ul>
-      <li>Get</li>
+      <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-PlayerData-Get">Get</a></li>
       <li>GetList</li>
       <li>Set</li>
       <li>HasValue</li>
@@ -52,6 +52,7 @@
       <li>Insert</li>
       <li>Delete</li>
     </ul>
+    <li>OfflineZocker</li>
     <li>Item Serializer</l>
     <li>Custom Event</li>
   </ul>
