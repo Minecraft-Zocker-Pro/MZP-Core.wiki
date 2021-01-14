@@ -86,5 +86,5 @@ StorageManager.getSQLiteDatabase().createTable(createTable);
 ```
 
 <p>
-After the successful setup, you can continue with PlayerData Get tutorial.
+After the successful setup, you can continue with <a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-PlayerData-Get">PlayerData Get</a> tutorial.
 </p>
