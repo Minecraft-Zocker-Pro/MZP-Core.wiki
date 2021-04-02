@@ -42,7 +42,7 @@ Every response from the PlayerData give you the object CompletableFuture back. T
 Before we can start there is one thing we need to consider. <br>
 The API must be able work with single and multplie servers (network).
 
-It is advisable, to implemt following into the configartion file:<br>
+It is advisable, to implement following into the configartion file:<br>
 </p>
 
 ```
