@@ -22,7 +22,7 @@ Storage options:
  <li>MySQL</li>
 </ul>
 
-To improve the performance it is possible to setup a internal memory cache system or a external cache system with redis.<br>
+To improve the performance is it possible to setup a internal memory cache system or a external cache system with redis.<br>
 Calling, example the .get() method from the PlayerData, it load automatic in background (SQL or MySQL) the requested data. No SQL knowledge required! <br>
 
 The structure:<br>
