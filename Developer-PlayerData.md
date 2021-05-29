@@ -31,7 +31,7 @@ PlayerData -> DatabaseHelper -> DatabaseInterface<br>
 It is always possible to switch between SQL and MySQL.
 </p>
 
-<b>Synchron und Asynchron</b>
+<b>Synchron and Asynchron</b>
 <p>
 The API work mainly only asynchron. It is not recommended to use it synchron.<br>
 Every response from the PlayerData give you the object CompletableFuture back. That mean, you have still the possibility to work synchron.
