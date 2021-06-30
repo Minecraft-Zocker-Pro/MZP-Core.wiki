@@ -56,6 +56,11 @@
     <li>Item Serializer</l>
     <li>Custom Event</li>
   </ul>
+<li>Utilit</li>
+<ul>
+  <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-ArmorManager">ArmorManager</a></li>
+  <li><a href="https://github.com/Minecraft-Zocker-Pro/MZP-Core/wiki/Developer-InvisibilityManager">InvisibilityManager</a></li>
+</ul>
 <li>Common Problems</li>
 <li>Frequently Asked Questions</li>
 </ul>
